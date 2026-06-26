@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Left Sweeping Circular Arc (Navy to Yellow Gradient Representation) -->
+    <!-- Sweeps around the left-top quadrant -->
+    <path
+        android:strokeColor="#0033A0"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M38,30 A24,24 0 1,0 48,74" />
+
+    <!-- Building 1 (Background Navy) -->
+    <path
+        android:fillColor="#050B18"
+        android:pathData="M58,72 L58,38 L66,30 L66,72 Z" />
+
+    <!-- Building 2 (Mid-ground Blue) -->
+    <path
+        android:fillColor="#0033A0"
+        android:pathData="M66,72 L66,30 L72,24 L72,72 Z" />
+
+    <!-- Building 3 (Foreground Navy) -->
+    <path
+        android:fillColor="#050B18"
+        android:pathData="M72,72 L72,40 L84,40 L84,72 Z" />
+
+    <!-- Windows on Building 3 (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,44 h2 v3 h-2 z M80,44 h2 v3 h-2 z M75,50 h2 v3 h-2 z M80,50 h2 v3 h-2 z M75,56 h2 v3 h-2 z M80,56 h2 v3 h-2 z M75,62 h2 v3 h-2 z M80,62 h2 v3 h-2 z M75,68 h2 v3 h-2 z M80,68 h2 v3 h-2 z" />
+
+    <!-- Highlight line on Building 1 -->
+    <path
+        android:strokeColor="#4DFFFFFF"
+        android:strokeWidth="0.8"
+        android:fillColor="#00000000"
+        android:pathData="M62,35 L62,71" />
+
+    <!-- Letter "P" (Dark Navy) -->
+    <path
+        android:fillColor="#050B18"
+        android:pathData="M24,35 h14 c5,0 9,4 9,9 c0,5 -4,9 -9,9 H30 v12 H24 Z M30,40 v8 h4 c2.2,0 4,-1.8 4,-4 c0,-2.2 -1.8,-4 -4,-4 Z" />
+
+    <!-- Letter "E" (Dark Navy) -->
+    <path
+        android:fillColor="#050B18"
+        android:pathData="M43,35 h14 v5 H49 v6 h6 v5 H49 v6 h8 v5 H43 Z" />
+
+    <!-- Lightning Bolt (Neon Yellow/Gold) -->
+    <path
+        android:fillColor="#FBFF00"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="0.5"
+        android:pathData="M48,26 L36,51 h7 L39,70 L51,45 h-6 Z" />
+        
+</vector>

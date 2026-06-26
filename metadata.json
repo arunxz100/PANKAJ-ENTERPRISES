@@ -1,0 +1,6 @@
+{
+  "name": "Pankaj Enterprises",
+  "description": "Premium Electrical AMC Support app for Residential and Commercial Buildings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
